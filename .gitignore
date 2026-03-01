@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+node_modules/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# Private implementation files (never commit)
+# agent.md
+# governance.md
+# *.heuristics
+# *.allowlist
